@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Health Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🖥️ System Health Monitor</h1>
+            <div class="controls">
+                <select id="osFilter"><option value="">All OS</option></select>
+                <select id="statusFilter">
+                    <option value="">All Status</option>
+                    <option value="healthy">Healthy</option>
+                    <option value="issues">Issues</option>
+                </select>
+                <button id="refreshBtn">🔄 Refresh</button>
+                <button id="exportBtn">📊 Export</button>
+            </div>
+        </header>
+
+        <div class="stats-grid" id="statsGrid">
+            <div class="stat-card">
+                <h3 id="totalSystems">0</h3>
+                <p>Total Systems</p>
+            </div>
+            <div class="stat-card healthy">
+                <h3 id="healthySystems">0</h3>
+                <p>Healthy</p>
+            </div>
+            <div class="stat-card issues">
+                <h3 id="issuesSystems">0</h3>
+                <p>With Issues</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="recentCheckins">0</h3>
+                <p>Recent (24h)</p>
+            </div>
+        </div>
+
+        <div class="systems-grid" id="systemsGrid">
+            <!-- System cards populated by JavaScript -->
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

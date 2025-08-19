@@ -1,0 +1,4 @@
+requests==2.31.0
+psutil==5.9.5
+schedule==1.2.0
+platform==1.0.8
